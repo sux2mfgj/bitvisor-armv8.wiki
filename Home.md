@@ -3,5 +3,7 @@ Welcome to the bitvisor-armv8 wiki!
 ### How to Build
 
 ```
-$ make -f Makefile.arch64
+$ make config
+$ make CROSS_COMPILE=aarch64-linux-gnu-
 ```
+
